@@ -7,4 +7,4 @@
 <p align="center"=> i ain't got much to say :P other then this account is rather for testing ^-^!!
 
 
-<p align="center"=> main account is <a href="https://github.com/JollyMatthew/JollyMatthew">Matthew.github</a>
+<p align="center"=> main account is <a href="https://github.com/JollyMatthew">Matthew.github</a>
