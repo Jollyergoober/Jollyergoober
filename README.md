@@ -8,8 +8,7 @@
 <div align="center">
 <details> <summary> byi </summary>
 <sub>
-I am a sensitive so be careful with rude jokes or harsh words !! <br> cxh as always or selective at times if im in a bad mood ^-^ !!
-check my other accounts socials for more!!
+I am a sensitive so be careful with rude jokes or harsh words !! <br> cxh as always or selective at times if im in a bad mood ^-^ !! <br> check my other accounts socials for more!!
 
 
 </sub>
