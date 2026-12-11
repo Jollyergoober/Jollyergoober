@@ -4,6 +4,19 @@
 
 <p align="center"=> I love the backrooms
 <p align="center"=><img src="https://github.com/Jollyergoober/Jollyergoober/blob/055c5ef4f375264f73a813b43ec09dcbf8640472/backrooms-movie-backrooms.gif" width="500">
+
+<div align="center">
+<details> <summary> byi </summary>
+<sub>
+I am a sensitive so be careful with rude jokes or harsh words !! <br> cxh as always or selective at times if im in a bad mood ^-^ !!
+check my other accounts socials for more!!
+
+
+</sub>
+</details> </div>
+
+
+
 <p align="center"=> i ain't got much to say :P other then this account is rather for testing ^-^!!
 
 
