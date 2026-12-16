@@ -17,7 +17,7 @@ I am a sensitive person so be careful with rude jokes or harsh words !! <br> cxh
 <p/>
 
 <p align="center"=>
-${\tiny\color{#502916} hel \color{#66351C}lo \color{#7A3F22}the\ \color{#874625}re \color{#935429}do:\ nt/ \color{#874625}be\color{#7A3F22}/ \color{#66351C}to \color{#502916}intereact}$
+${\tiny\color{#505050}in \color{#5B5B5B}s \color{#656565}pir \color{#7A7A7A}ed\ b \color{#8E8E8E}y\ ev \color{#7A7A7A}er\color{#656565}y \color{#5B5B5B}o \color{#505050}ne!}$
 
 
 <p align="center"=> i ain't got much to say :P other then this account is rather for testing ^-^!!
