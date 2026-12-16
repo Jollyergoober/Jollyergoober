@@ -14,6 +14,10 @@ I am a sensitive person so be careful with rude jokes or harsh words !! <br> cxh
 </sub>
 </details> </div>
 
+<p/>
+
+<p align="center"=>
+${\tiny\color{#502916} hel \color{#66351C}lo \color{#7A3F22}the\ \color{#874625}re \color{#935429}do:\ nt/ \color{#874625}be\color{#7A3F22}/ \color{#66351C}to \color{#502916}intereact}$
 
 
 <p align="center"=> i ain't got much to say :P other then this account is rather for testing ^-^!!
